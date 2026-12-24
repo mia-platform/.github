@@ -24,7 +24,6 @@ We believe in the open source community, we think it is important to give back a
 
 * [MongoDB CRUD Service](https://github.com/mia-platform/crud-service): a lightweight application that exposes an HTTP Interface to perform CRUD operations on MongoDB collections;
 * [micro-lc](https://github.com/micro-lc): a micro-frontend orchestrator;
-* [kube-green](https://github.com/kube-green): a k8s operator that helps you reduce CO2 emissions while saving energy and money;
 * [Rönd](https://github.com/rond-authz): an open source RBAC solution to manage authorization on custom applications;
 * [Mia-Platform Marketplace](https://github.com/mia-platform-marketplace): our marketplace central registry.
 
